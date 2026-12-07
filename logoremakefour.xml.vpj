@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VideoPadProject>
+  <Media>
+    <Image id="1" name="Gacha"
+           source="https://logoremakefour8.github.io/lrfeditor/img/gacha.jpg"/>
+    <Text id="2" textId="3" name="Gacha"/>
+    <TextContent id="3">Gacha the same Good Morning</TextContent>
+
+    <Image id="4" name="Russia Canin"
+           source="https://logoremakefour8.github.io/lrfeditor/img/russiacanin.jpg"/>
+    <Text id="5" name="Russia Canin">Have friends to Russia Canin</Text>
+
+    <Image id="6" name="Thanks!"
+           source="https://logoremakefour8.github.io/lrfeditor/img/50%20Coins.png"/>
+    <Text id="7" name="Thanks!">Thanks for watching!</Text>
+  </Media>
+
+  <Timeline>
+    <Clip imageId="1" textId="2" start="00:00.00" end="00:03.00"/>
+    <Clip imageId="4" textId="5" start="00:03.01" end="00:08.28"/>
+    <Clip imageId="6" textId="7" start="00:08.29" end="00:10.28"/>
+  </Timeline>
+
+  <Fades>
+    <FadeIn time="00:00.00"/>
+    <FadeOut time="00:09:08"/>
+  </Fades>
+</VideoPadProject>
